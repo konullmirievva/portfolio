@@ -1,0 +1,202 @@
+@use '../variables' as*;
+@import '../mixins';
+.project-cards{
+    .container{
+      margin-inline: auto;  
+        .row{
+            flex-direction: column;
+            padding-block: 64px;
+            align-items: center;
+            p{
+                color: gray;
+            }
+            width: 100%;
+            a{
+                z-index: 11;
+                cursor: pointer;
+                width: 100%;
+                height: 300px;
+                display: flex;
+              justify-content: space-between;
+                align-items: center;
+           gap: 30px;
+           border-block: 1px solid rgb(61, 60, 60);
+           &:hover {
+            img{
+            scale: (1.2);
+           }
+           }
+            &:hover {
+                .card-text{
+            scale: (0.9);
+           }
+            }
+                .card-img{
+             width: 1300px;
+             height: 250px;
+             overflow: hidden;
+                }
+                .card-text{flex-direction: column;
+                    gap: 20px;
+                    display: flex;
+
+                    h2{
+                        font-size: 2rem;
+                    }
+                    font-size: 18px;
+                    display: flex;
+                    flex-direction: column;
+                                          .tech-stack {
+                        display: flex;
+                        padding-block: 18px;
+                        gap: 15px;
+
+                        .tech-item {
+                            transition: .2s all ease-out;
+                            z-index: 7;
+                            outline: 1px solid;
+                            width: fit-content;
+                            padding: 5px 10px;
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            &:hover{
+                                background-color: aliceblue;
+                            
+                                
+                            }
+                            &:hover i,
+                            &:hover p{
+                                    color: black ;
+                            }
+
+                            p {
+                                line-height: normal;
+                                padding-block: 0;
+                                color: $techBtnColor;
+
+                            }
+
+                            .scss-icon {
+                                width: 20px;
+                                height: 20px;
+                            }
+                        }
+                    }  
+                }
+                .arrow{
+              
+                }
+            }
+
+            .num-btns{
+                display: flex;
+            margin-top: 30px;
+            border-block: 1px solid rgb(72, 67, 67);
+                button{
+                    width: 50px;
+                    height: 40px;
+                    background-color: rgb(217, 43, 43);
+                    border: none;
+                    outline: 0;
+                    color: $textColor;
+                    z-index: 11;
+cursor: pointer;
+                    
+                }
+            }
+        }
+        form{
+            padding-top: 20px;
+            width: 100%;
+            z-index: 111;
+            position: absolute;
+            display: flex;
+            align-items: center;
+           input{
+            padding-left: 5px;
+            width: 17%;
+            height: 30px;
+            padding-block: 15px;
+            font-size: 14px;
+           }
+        }
+    }
+}
+
+
+@media (max-width:850px) {
+    
+    .project-cards{
+    .container{
+      margin-inline: auto;
+      text-align: center;  
+        .row{
+            flex-direction: column;
+            padding-block: 64px;
+            align-items: center;
+            p{
+                color: gray;
+            }
+            width: 100%;
+            a{
+                padding-top: 20px;
+                z-index: 11;
+                cursor: pointer;
+                width: 100%;
+                height: fit-content;
+                display: flex;
+                text-align: center;
+                flex-direction: column;
+              justify-content: space-between;
+                align-items: center;
+           gap: 30px;
+           border-block: 1px solid rgb(61, 60, 60);
+       
+         
+                .card-img{
+             width:fit-content;
+             height: 150px;
+             overflow: hidden;
+                }
+                .card-text{flex-direction: column;
+                    gap: 20px;
+                    display: flex;
+
+                  
+                    font-size: 18px;
+                    display: flex;
+                    flex-direction: column;
+                                          .tech-stack {
+                        display: flex;
+                        padding-block: 18px;
+                        gap: 15px;
+
+                    }  
+                }
+                .arrow{
+              
+                }
+            }
+
+            }
+        }
+        form{
+            padding-top: 20px;
+            width: 100%;
+            z-index: 111;
+            position: absolute;
+          display: flex;
+          justify-content: center;
+          padding-right: 20px;
+           input{
+            padding-left: 5px;
+            width: 35%;
+            height: 30px;
+            padding-block: 15px;
+            font-size: 14px;
+           }
+        }
+    }
+
+}

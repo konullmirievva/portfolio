@@ -1,0 +1,99 @@
+@mixin boxes() {
+  position: absolute;
+  inset: 0;
+  height: 0;
+  width: 100%;
+  overflow: hidden;
+  transition: all 3s ease;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 30px);
+  grid-auto-rows: 30px;
+  justify-content: center;
+  .box {
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    transition: all 0.3s ease;
+  }
+}
+
+@mixin sectionHead() {
+  .sectionHead {
+    border-bottom: 1px solid $borderColor;
+    margin-bottom: 50px;
+    h2,
+    span {
+      font-size: 12px;
+      font-weight: 590;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    span {
+      font-weight: 400;
+    }
+  }
+}
+
+@mixin infoLink() {
+  .infoLink {
+    color: $pureWhite;
+    text-transform: uppercase;
+    line-height: 14px;
+    text-shadow: 0 0 5px $primaryColor;
+    border-bottom: 2px solid $borderColor;
+    &:hover {
+      border-color: $primaryColor;
+      color: $pureBlack;
+    }
+  }
+}
+
+@mixin download() {
+  margin: 40px 0;
+  transition: all 3s ease;
+  transform: translateY(100%);
+  opacity: 0;
+  z-index: 99;
+  display: inline-block;
+  a {
+    position: relative;
+    color: $pureWhite;
+    font-size: 18px;
+    font-weight: 590;
+    transition: all 0.5s ease;
+    border: 1px solid $borderColor;
+    border-radius: 4px;
+    padding: 10px 28px;
+    .cvText {
+      padding-left: 14px;
+    }
+    .cvIcon {
+      position: absolute;
+      top: 20%;
+      left: 5px;
+      transition: all 0.5s ease;
+      &.normal {
+        opacity: 1;
+        transform: translateX(0);
+      }
+      &.download {
+        opacity: 0;
+        transform: translateX(-50%);
+      }
+    }
+    &:hover {
+      border-color: $hoverColor;
+      box-shadow: 0 0 8px 2px $hoverColor;
+    }
+    &:hover .normal {
+      opacity: 0;
+      transform: translateX(-50%);
+    }
+
+    &:hover .download {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}

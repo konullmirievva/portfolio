@@ -1,0 +1,197 @@
+@use '../variables' as*;
+@import '../mixins';
+
+.works {
+    .container {
+        .row {
+            flex-direction: column;
+
+            .heading {
+                @include heading();
+
+                .view-expertise-btn {
+                    @include btn(140px, 50px, 30px);
+                    outline: 1px solid $btnBorder;
+
+
+                }
+
+                padding-block: 48px;
+            }
+
+            .works-area {
+                display: grid;
+                grid-template-columns: auto;
+                gap: 40px;
+                grid-template-rows: 1fr;
+                overflow: hidden;
+
+                .item {
+
+                    height: 400px;
+                    position: relative;
+                    overflow: hidden;
+
+                    &:hover .item-text {
+                        opacity: 1;
+                    }
+
+                    &:hover .item-img {
+                        transform: scale(1.1);
+                    }
+
+                    &:hover {
+
+                        &::after {
+                            content: '';
+                            display: block;
+                            top: 0;
+                            left: 0;
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            background-color: rgba(0, 0, 0, 0.507);
+                        }
+                    }
+
+                }
+
+                .item-img {
+                width: 100%;
+                height: 100%;
+
+                }
+
+                .item-text {
+                    width: 100%;
+                    opacity: 0;
+                    position: absolute;
+                    bottom: 5px;
+                    left: 0;
+                    color: $textColor;
+                    font-size: 2rem;
+                    font-weight: 900;
+                    letter-spacing: 1px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding-inline: 10px;
+                    line-height: 1;
+                    z-index: 5;
+
+                }
+
+                .item1 {
+                    grid-area: 1/1/2/2;
+                }
+
+                .item2 {
+                    grid-area: 1/2/2/4;
+                }
+
+            }
+        }
+    }
+}
+
+@media (max-width:680px) {
+    .works {
+        .style{
+            height: 10px !important;
+        }
+    .container {
+        .row {
+    
+            flex-direction: column;
+
+            .heading {
+                @include heading();
+                h2{
+                    font-size: 1.9rem
+                }
+
+                .view-expertise-btn {
+                    @include btn(130px, 50px, 30px);
+                    outline: 1px solid $btnBorder;
+
+
+                }
+
+                padding-block: 48px;
+            }
+
+            .works-area {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 40px;
+                grid-template-rows: 1fr;
+                overflow: hidden;
+
+                .item {
+
+                    height: 300px;
+                    position: relative;
+                    overflow: hidden;
+
+                    &:hover .item-text {
+                        opacity: 1;
+                    }
+
+                    &:hover .item-img {
+                        transform: scale(1.1);
+                    }
+
+                    &:hover {
+
+                        &::after {
+                            content: '';
+                            display: block;
+                            top: 0;
+                            left: 0;
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            background-color: rgba(0, 0, 0, 0.507);
+                        }
+                    }
+
+                }
+
+                .item-img {
+                width: 100%;
+                height: 100%;
+
+                }
+
+                .item-text {
+                    width: 100%;
+                    opacity: 0;
+                    position: absolute;
+                    bottom: 5px;
+                    left: 0;
+                    color: $textColor;
+                    font-size: 2rem;
+                    font-weight: 900;
+                    letter-spacing: 1px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding-inline: 10px;
+                    line-height: 1;
+                    z-index: 5;
+
+                }
+
+                .item1 {
+                    grid-area:auto;
+                }
+
+                .item2 {
+                    grid-area:auto;
+                }
+
+            }
+        }
+    }
+}
+}

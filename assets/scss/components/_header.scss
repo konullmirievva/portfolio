@@ -1,0 +1,191 @@
+@use '../variables' as*;
+@import '../mixins';
+
+.header {
+  padding-block: 32px;
+
+  .container {
+    .row {
+      width: 100%;
+      justify-content: space-between;
+
+      .logo {
+padding-bottom: 5px;
+        width:110px;
+        height: 70px;
+        position: relative;
+        &:hover{
+         padding-left: 5px;
+        }
+
+      }
+    
+
+      .nav-area {
+        display: flex;
+        gap: 100px;
+        align-items: center;
+
+        .nav-area a:hover~a {
+          margin-bottom: 3px;
+        }
+
+        .nav-bar {
+          .nav-list {
+            display: flex;
+            gap: 50px;
+
+            .nav-item {
+              display: flex;
+
+              a {
+                z-index: 111;
+                display: flex;
+                flex-direction: column;
+
+                p {
+                  color: $linkUpColor;
+                  font-size: .75rem;
+                  line-height: 1rem;
+
+                }
+
+                .title {
+                  font-size: .875rem;
+                  line-height: 1.25rem;
+                  font-weight: 800;
+                  letter-spacing: .1em;
+                  text-transform: uppercase;
+                  color: $navColor;
+                  font-style: italic;
+                  transition: .1s all ease-in;
+              &:hover {
+               
+              text-decoration: underline;
+              scale: (1.1)
+            
+              }
+                }
+              }
+
+            }
+          }
+        }
+
+        .resume-btn {
+          @include btn(140px, 48px, 30px);
+          background-color: $btnColor;
+
+          .resume-text {
+
+            white-space: nowrap;
+            left: -30px;
+
+            .download {
+              min-width: 20px;
+              min-height: 20px;
+            }
+          }
+        }
+
+      }
+    }
+  }
+}
+
+@media (max-width:850px) {
+  
+
+.header {
+  padding-block: 32px;
+
+  .container {
+    .row {
+      width: 100%;
+      justify-content: space-between;
+
+      .logo {
+        width: 110px;
+        height: 70px;
+        position: relative;
+        &:hover{
+         padding-left: 5px;
+        }
+
+      }
+    
+
+      .nav-area {
+        display: flex;
+        gap: 100px;
+        align-items: center;
+    flex-wrap: wrap;
+        .nav-area a:hover~a {
+          margin-bottom: 3px;
+        }
+
+        .nav-bar {
+
+          .nav-list {
+            display: flex;
+            
+
+            .nav-item {
+              display: flex;
+gap: 30px;
+              a {
+                z-index: 111;
+                display: flex;
+                flex-direction: column;
+
+                p {
+                  color: $linkUpColor;
+                  font-size: .75rem;
+                  line-height: 1rem;
+
+                }
+
+                .title {
+                  font-size: .875rem;
+                  line-height: 1.25rem;
+                  font-weight: 800;
+                  letter-spacing: .1em;
+                  text-transform: uppercase;
+                  color: $navColor;
+                  font-style: italic;
+                  transition: .1s all ease-in;
+              &:hover {
+               
+              text-decoration: underline;
+              scale: (1.1)
+            
+              }
+                }
+              }
+
+            }
+          }
+        }
+
+        .resume-btn {
+          @include btn(140px, 48px, 30px);
+          background-color: $btnColor;
+
+          .resume-text {
+
+            white-space: nowrap;
+            left: -30px;
+
+            .download {
+              min-width: 20px;
+              min-height: 20px;
+            }
+          }
+        }
+
+      }
+    }
+  }
+}
+
+}

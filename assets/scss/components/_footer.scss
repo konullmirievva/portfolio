@@ -1,0 +1,221 @@
+    @use '../variables' as*;
+    @import '../mixins';
+
+    .footer {
+        background-color: #070707;
+
+        .container {
+            .row {
+                flex-direction: column;
+
+                .talking {
+
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    padding-block: 85px;
+                    gap: 50px;
+
+                    h3 {
+                        font-size: 4.1rem;
+                        font-weight: 900;
+                        letter-spacing: 1px;
+                    }
+
+                    a {
+                        @include btn(235px, 70px, 25px);
+                        background-color: $btnColor;
+
+                        .download-text {
+                            white-space: nowrap;
+                            left: -30px;
+                            font-size: 1.2rem;
+
+                            .download {
+                                min-width: 20px;
+                                min-height: 20px;
+                            }
+                        }
+
+
+                    }
+                }
+
+            }
+        }
+
+        .footer-links {
+            background-color: #000000;
+            width: 100%;
+            display: flex;
+
+
+            a {
+                z-index: 10;
+                height: 200px;
+                font-size: 3rem;
+                font-weight: 900;
+                border-right: 1px solid #82747456;
+                border-bottom: 1px solid #82747456;
+                width: calc(100%/3);
+                display: flex;
+                justify-content: center;
+                transition: .3s all ease-in;
+                align-items: center;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: #3a3a3a56;
+
+                }
+            }
+
+        }
+
+        .footer-end {
+
+            width: 100%;
+            display: flex;
+
+            p {
+                width: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.2rem;
+                gap: 5px;
+            }
+
+            .social-icons {
+
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 50%;
+
+
+                a {
+                    font-size: 2rem;
+                    width: calc(100%/3);
+                    border-left: 1px solid #82747456;
+                    text-align: center;
+                    padding-block: 35px;
+                    transition: .3s all ease-in;
+
+                    &:hover {
+                        background-color: #3a3a3a56;
+
+                    }
+
+                    z-index: 11;
+                }
+            }
+        }
+    }
+
+    @media (max-width:700px) {
+        .footer {
+            background-color: #070707;
+
+            .container {
+                .row {
+                    flex-direction: column;
+
+                    .talking {
+
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        padding-block: 85px;
+                        justify-content: center;
+                        gap: 30px;
+                        text-align: center;
+
+                        h3 {
+                            font-size: 2.1rem;
+                            font-weight: 900;
+                            letter-spacing: 1px;
+                        }
+
+                        a {
+                            @include btn(235px, 70px, 25px);
+                            background-color: $btnColor;
+
+                            .download-text {
+                                white-space: nowrap;
+                                left: -30px;
+                                font-size: 1.2rem;
+
+                                .download {
+                                    min-width: 20px;
+                                    min-height: 20px;
+                                }
+                            }
+
+
+                        }
+                    }
+
+                }
+            }
+
+            .footer-links {
+                background-color: #000000;
+                width: 100%;
+                display: flex;
+flex-direction: column;
+
+                a {
+                   
+                    height: 100px;
+                    font-size: 1.7rem;
+                    letter-spacing: 1px;
+                  
+                    width: 100%;
+           
+
+                  
+                }
+
+            }
+
+            .footer-end {
+
+                width: 100%;
+               
+                p {
+                    width: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 1.2rem;
+                    gap: 5px;
+                    white-space: nowrap;
+                }
+
+                .social-icons {
+
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 50%;
+
+
+                    a {
+                        font-size: 1.7rem;
+                   
+                        padding-block: 10px;
+                      
+
+                        &:hover {
+                            background-color: #3a3a3a56;
+
+                        }
+
+                        z-index: 11;
+                    }
+                }
+            }
+        }
+
+    }

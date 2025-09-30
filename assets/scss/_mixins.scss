@@ -1,0 +1,78 @@
+@use 'variables' as*;
+
+@mixin btn($w, $h, $gap) {
+    width: $w;
+    height: $h;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow-x: hidden;
+   &:hover:after{
+            content: '';
+            display: block;
+            position: absolute;
+            width: $w;
+            height: $h;
+            left: auto;
+            top: 0;
+            background-color:$afterColor ;
+            
+        }
+    .btn-text {
+        width: $w;
+        height: $h;
+        display: flex;
+        align-items: center;
+        gap: $gap;
+        position: absolute;
+        transition: .3s all ease-in;
+        transition-timing-function:
+            cubic-bezier(.4, 0, .2, 1);
+        transition-duration: .15s;
+        white-space: nowrap;
+
+        z-index: 5;
+        &:hover { background-color: (44, 42, 42, 0.712);
+            transform: translateX(40px);
+           
+        }
+     
+    }
+}
+
+@mixin noise($opacity: 0.25) {
+  position: absolute;
+  inset: 0;
+  background: black;
+  filter: url(#noise);
+  animation: noiseAnim  infinite;
+  opacity: $opacity;
+  width: 100%;
+  height: 100%;
+}
+
+@mixin fs-lh-fw($fs,$lh,$fw){
+    font-size: $fs;
+    line-height: $lh;
+    font-weight: $fw;
+}
+
+@mixin heading(){
+     width: 100%;
+            display: flex;
+             justify-content: space-between;
+            align-items: center;
+
+            h2 {
+                font-size: 3rem;
+                line-height: 1;
+            }
+              .view-text {
+                    font-size: 1.1rem;
+                    text-transform: capitalize;
+                    left: -30px;
+                }
+
+          
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/scss/index.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="noise"></div>
+
+    <!-- filter üçün gizli SVG -->
+    <svg width="0" height="0">
+        <filter id="noise">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+        </filter>
+    </svg>
+    <header class="header" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="row">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/icons/chatgpt-logosu.svg" alt="">
+                </a>
+                <div class="nav-area">
+                    <nav class="nav-bar">
+                        <ul class="nav-list">
+                            <li class="nav-item"><a href="index.html">
+                                    <p>Main</p>
+                                    <p class="title">Home</p>
+                                </a></li>
+                            <li class="nav-item"><a href="about.html">
+                                    <p>learn more</p>
+                                    <p class="title">About</p>
+                                </a></li>
+                            <li class="nav-item"><a href="projects.html">
+                                    <p>Check about my</p>
+                                    <p class="title">Project</p>
+                                </a></li>
+                            <li class="nav-item"><a href="contact.html">
+                                    <p>let's get</p>
+                                    <p class="title">contact</p>
+                                </a></li>
+                        </ul>
+                    </nav>
+
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div style="height: 100px;"></div>
+            <div class="container">
+                <div class="row">
+                    <h1 class="heading" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                        <p class="name">Hey, I'm Konul </p>
+                        <p class="g-text">and I'm a junior</p>
+                        <p class="frontend">Frontend developer</p>
+                    </h1>
+
+                    <p class="r-text">Writting clean, maintainable and scalable code that pushes the envelope.</p>
+                    <div class="btns">
+                        <a href="assets/images/Konul Miriyeva CV.pdf" class="case-btn">
+                            <div class="case-text btn-text">
+                                <i class="fa-solid fa-arrow-right"></i>
+                                <span>case studies</span>
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="download-btn" download="">
+                            <div class="download-text btn-text">
+                                <div class="download"><img src="assets/images/icons/download.svg" alt=""></div>
+                                <span>Download Resumé</span>
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div style="height: 100px;"></div>
+        </section>
+        <section class="tools">
+            <div class="container">
+                <div class="row">
+                    <div class="heading">
+                        <h2>With the right tools for the job</h2>
+                        <a href="#" class="view-expertise-btn">
+                            <div class="btn-text view-text">
+                                <i class="fa-solid fa-arrow-right"></i>
+                                <span>view stack expertise</span>
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div style="height: 50px;"></div>
+            <div class="slider">
+                <div class="slide-track">
+                    <!-- <div class="item">
+                        <i class="fa-brands fa-html5"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-git-alt"></i>
+                        <span>git</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>github</span>
+                    </div>
+                    <div class="item">
+                        <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
+                        <span>SCSS</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="item"><i class="fa-brands fa-square-js"></i>
+                        <span>JS</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-html5"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-git-alt"></i>
+                        <span>git</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>github</span>
+                    </div>
+                    <div class="item">
+                        <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
+                        <span>scss</span>
+                    </div>
+                    <div class="item">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <span>css</span>
+                    </div>
+                    <div class="item"><i class="fa-brands fa-square-js"></i>
+                        <span>js</span>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+        <section class="works">
+            <div style="height:100px ;" class="style"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="heading">
+                        <h2>Selected work</h2>
+                        <a href="projects.html" class="view-expertise-btn">
+                            <div class="btn-text view-text">
+                                <i class="fa-solid fa-arrow-right"></i>
+                                <span>view all</span>
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="works-area">
+                        <!-- <div class="item item1" data-aos="zoom-in-right"  data-aos-duration="1000">
+                            <div class="item-img">
+                                <img src="assets/images/work-1.JPG" alt="">
+                            </div>
+                            <div class="item-text">
+                                <p>Sure Dry...</p>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                        <div class="item item2" data-aos="zoom-in-left" data-aos-duration="1000">
+                            <div class="item-img"><img src="assets/images/work2.png" alt=""></div>
+                            <div class="item-text">
+                                <p>Gerimed Mobility</p>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div> -->
+                        <!-- <div class="item item3" data-aos="zoom-in-right" data-aos-duration="1000">
+                            <div class="item-img"><img src="assets/images/work3.png" alt=""></div>
+                            <div class="item-text">
+                                <p>Cyclework Lbg</p>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+                        <div class="item item4" data-aos="zoom-in-left" data-aos-duration="1000">
+                            <div class="item-img"><img src="assets/images/work-2.JPG" alt=""></div>
+                            <div class="item-text">
+                                <p>Mobility Crunch</p>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="introduction">
+            <div class="container">
+                <div class="row">
+                    <h3 class="heading">A quick introductory speech, go!</h3>
+                    <div class="info">
+                        <div class="solve">
+                            <h4>I like to solve problems</h4>
+                            <p>Driven by a curious mindset, I've built and deployed projects of all sizes for the past
+                                few years—tinkering and tweaking with code until I have the best solution.
+                                <br><br>
+                                Currently, I'm a Frontend web developer for Leverage BPO, where I materialize the work
+                                of skilled and professional designers into results-driven websites. I keep myself
+                                well-versed in modern development practices, all the while enjoying what I do.
+                            </p>
+                        </div>
+                        <div class="free-time">
+                            <h4>When I'm not on the job</h4>
+                            <p>I enjoy going on outdoor adventures with my bicycle, falling while learning new
+                                skateboard tricks at the local park, having a good laugh, and entertaining my
+                                fascination with UX/UI. I like to take an enthusiastic approach to development and
+                                experiment with different approaches to see what works best.</p>
+                        </div>
+                        <div class="with">
+                            <h4>Specializing in:</h4>
+                            <div class="tech-stack">
+                                <!-- <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000"><i class="fa-brands fa-square-js"></i>
+                                    <p>Javascript</p>
+                                </div>
+                                <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000"><i class="fa-brands fa-html5"></i>
+                                    <p>HTML5</p>
+                                </div>
+                                <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+                                    <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
+                                    <p>SCSS</p>
+                                </div>
+                                <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000"><i class="fa-brands fa-css3-alt"></i>
+                                    <p>CSS</p>
+                                </div>
+                                <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+                                    <i class="fa-brands fa-git-alt"></i>
+                                    <p>Git</p>
+                                </div>
+                                <div class="tech-item" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+                                    <i class="fa-brands fa-github"></i>
+                                    <p>Github</p>
+                                </div> -->
+                            </div>
+                        </div>
+                         <div class="tab">
+                    <button type="button" onclick="showTabContent('general')" id="default" >General Skills</button>
+                    <button type="button" onclick="showTabContent('frontEnd')" >Frontend Skills</button>
+                </div>
+                <div id="general" class="tabContent">
+                    <!-- <p>Problem Solving &Analytical Thinking</p>
+                    <p>Team Collaboration & Communication</p>
+                    <p>Adaptability & Continuous Learning</p> -->
+                </div>
+                <div id="frontEnd" class="tabContent">
+                    <!-- <p>HTML5, CSS3, SCSS, JAVASCRIPT</p>
+                    <p>Responsive Web Design</p>
+                    <p>CSS Framework (Bootstrap, Tailwind CSS)</p>
+                    <p>JS Framework (React.js)</p> -->
+                </div>
+                    </div>
+
+                </div>
+               
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="talking">
+                    <h3>
+                        Think we're a good fit? <br>
+                        Let's get <span style="font-style: italic;">talking.</span>
+                    </h3>
+                    <a href="assets/images/Konul Miriyeva CV.pdf" class="download-btn" download="">
+                        <div class="download-text btn-text">
+                            <div class="download"><img src="assets/images/icons/download.svg" alt=""></div>
+                            <span>Download Resumé</span>
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" style="border-right: none;">Contact</a>
+        </div>
+        <div class="footer-end">
+            <p class="powered-by">Powered by <span class="name-icon">Ⓚ</span> with <i class="fa-sharp fa-solid fa-heart"
+                    style="color: #e01010;"></i></p>
+            <div class="social-icons">
+                <a
+                    href="https://www.linkedin.com/in/k%C3%B6n%C3%BCl-mirieva-116673281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+                    <i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/khnnnll?igsh=MjF3a3IzNzJxNHFn&utm_source=qr"><i
+                        class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script type="module" src="assets/js/app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+@use '../variables' as*;
+@import '../mixins';
+
+.tools {
+    .container {
+        .row {
+
+            .heading {
+                @include heading();
+                  .view-expertise-btn {
+                @include btn(250px, 50px, 30px);
+                outline: 1px solid $btnBorder;
+
+           
+            }
+            }
+        }
+    }
+
+    .slider {
+        width: 100%;
+        overflow: hidden;
+        background-color: rgba(36, 35, 35, 0.361);
+        padding-block: 25px;
+
+        .slide-track {
+            display: flex;
+            align-items: center;
+            gap: 130px;
+            width: calc(200%);
+            animation: scroll 10s linear infinite;
+
+            .item {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                i {
+                    font-size: 2.5rem;
+                }
+
+                span {
+                    letter-spacing: 3px;
+                    font-size: 2rem;
+                    text-transform: capitalize;
+                }
+
+                .scss-icon {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+        }
+    }
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width:850px) {
+    
+.tools {
+    .container {
+        .row {
+              .heading {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+                align-items: start !important;
+                @include heading();
+                  .view-expertise-btn {
+                @include btn(220px, 50px, 20px);
+                outline: 1px solid $btnBorder;
+
+           
+            }
+            }
+padding-bottom: -34px;
+            .heading {
+            
+h2{
+    font-size: 1.5rem;
+}
+           
+            }
+            }
+        }
+    }
+
+    .slider {
+        width: 100%;
+        overflow: hidden;
+        background-color: rgba(36, 35, 35, 0.361);
+        padding-block: 15px;
+
+        .slide-track {
+            display: flex;
+            align-items: center;
+            gap: 150px;
+            width: calc(200%);
+            animation: scroll 10s linear infinite;
+
+            .item {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                i {
+                    font-size: 1rem;
+                }
+
+                span {
+                    letter-spacing: 3px;
+                    font-size: 1rem;
+                    text-transform: capitalize;
+                }
+
+                .scss-icon {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+        }
+    }
+}
+

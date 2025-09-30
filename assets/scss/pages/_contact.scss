@@ -1,0 +1,179 @@
+@use '../variables' as*;
+@import '../mixins';
+
+.contact {
+    .container {
+        .row {
+            padding-block: 85px;
+
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+                width: 50%;
+                gap: 80px;
+
+                h3 {
+                    font-size: 3.6rem;
+                    letter-spacing: 1px;
+                    font-weight: 900;
+                }
+
+                .email-num {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 25px;
+
+
+                    a {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 5px;
+
+                        span {
+                            &:nth-child(1) {
+                                color: rgb(160, 155, 155);
+
+                                &:nth-child(2) {
+                                    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .social {
+                    display: flex;
+                    gap: 20px;
+
+                    .social-item {
+                        i {
+                            padding-right: 10px;
+                            font-size: 1.3rem;
+                            transition: .1 all ease-in;
+                            &:hover{
+                            
+                          text-shadow: 1px 1px 10px;
+                            }
+                        }
+
+                        span {
+                            color: rgb(160, 155, 155);
+                            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+                            line-height: 1.75rem;
+                               &:hover{
+                            
+                          color: #ffffff;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .contact-form {
+                z-index: 9;
+                width: 50%;
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+               
+
+
+                input {
+                    height: 50px;
+                }
+
+                .form-group {
+                    width: 100%;
+                    gap: 30px;
+                    display: flex;
+
+
+                   
+                }
+                 textarea {
+                        height: 150px;
+                         background-color: rgba(39, 38, 38, 0.384);
+                         border: 0;
+                         resize: none;
+                          color: #ffffff;
+                    }
+
+                    
+                    input {
+                        padding-left: 20px;
+                        font-size: 1.1rem;
+                        background-color: rgba(39, 38, 38, 0.384);
+                        width: 100%;
+outline: 0;
+border: 0;
+ color: #ffffff;
+&:hover{
+    border-bottom: 1px solid gray;
+}
+                    }
+                .send-btn {
+                    border: 0;
+                    outline: 0;
+                    color: #ffffff;
+                    @include btn(190px, 55px, 30px);
+                    background-color: $btnColor;
+
+cursor: pointer;
+                    .btn-text {
+                        white-space: nowrap;
+                        left: -30px;
+                        font-size: 1rem;
+
+                        .send-icon {
+                            min-width: 20px;
+                            min-height: 20px;
+                        }
+                    }
+
+
+
+                }
+            }
+        }
+    }
+}
+
+
+@media (max-width:850px) {
+    .contact {
+    .container {
+        .row {
+            padding-block: 35px;
+flex-direction: column;
+gap: 34px;
+            .contact-info {
+                flex-direction: column;
+                width: 100%;
+                gap: 40px;
+
+                h3 {
+                    font-size: 2.3rem;
+                    white-space: nowrap;
+                
+                }
+
+
+             
+            }
+
+            .contact-form {
+                z-index: 9;
+                width: 100%;
+               
+               
+
+
+           
+                    
+               
+            }
+        }
+    }
+}
+}

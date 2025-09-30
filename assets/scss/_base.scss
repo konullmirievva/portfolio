@@ -1,0 +1,74 @@
+@use 'variables' as*;
+@import 'mixins';
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    transition: .3s all ease-in;
+}
+
+a {
+    color: $linkColor;
+    cursor: pointer;
+    z-index: 33;
+}
+
+p{
+    z-index: 11;
+}
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body {
+position: relative;
+    background: #000; // əsas fon
+    color: $textColor;
+    overflow-x: hidden;
+   font-family: "Rubik", sans-serif;
+
+    .noise {
+        position: absolute;
+        @include noise(0.25); // mixin çağırış
+    }
+}
+
+@keyframes noiseAnim {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    25% {
+        transform: translate(-5%, -10%);
+    }
+
+    50% {
+        transform: translate(10%, 5%);
+    }
+
+    75% {
+        transform: translate(-5%, 5%);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+
+.container {
+
+    width: 93%;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+}
+

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="katman_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 931.5 730.93">
+  <!-- Generator: Adobe Illustrator 29.7.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 8)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .st1 {
+        fill: #fdfdfd;
+      }
+    </style>
+  </defs>
+  <rect x="82.96" y="-135.24" width="779.35" height="1006.98" transform="translate(104.38 840.89) rotate(-90)"/>
+  <g>
+    <polygon class="st1" points="399.8 134.87 460.18 196.09 303.78 353.6 460.18 510.45 400.45 571.68 181.72 353.6 399.8 134.87"/>
+    <polygon class="st1" points="460.18 196.15 515.7 141.43 658.53 283.26 800.76 141.43 856.29 195.59 658.53 393.95 460.18 196.15"/>
+    <path class="st1" d="M190.68,217.82l-82.11,82.11v-164.21h164.21c-27.39,27.39-54.72,54.72-82.11,82.11h0Z"/>
+    <path class="st1" d="M194.49,494.73l-82.11-82.11v164.21h164.21c-27.39-27.38-54.72-54.72-82.11-82.11h0Z"/>
+    <path class="st1" d="M856.19,479.51v-102.08l-102.08,102.08,102.08,102.08v-102.08h0Z"/>
+    <path class="st1" d="M461.63,477.81v-102.08l102.08,102.08-102.08,102.08v-102.08h0Z"/>
+  </g>
+  <rect class="st0" x="27.64" y="11.34" width="886.39" height="708.02"/>
+</svg>
