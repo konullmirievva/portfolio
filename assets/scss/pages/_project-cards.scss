@@ -32,7 +32,7 @@
            }
             }
                 .card-img{
-             width: 1300px;
+             min-width: 400px;
              height: 250px;
              overflow: hidden;
                 }
@@ -162,7 +162,7 @@ cursor: pointer;
                 .card-text{flex-direction: column;
                     gap: 20px;
                     display: flex;
-
+align-items: center;
                   
                     font-size: 18px;
                     display: flex;

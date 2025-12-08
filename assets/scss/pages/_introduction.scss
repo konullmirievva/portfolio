@@ -78,40 +78,40 @@
                 }
             }
         }
-        .tab{
-            padding-top: 20px;
-            display: flex;
-            position: relative;
-           button{
-      cursor: pointer;
-      color: #ffffff;
-      border: none;
-      transition: .1s all ease-in;
-      &:first-child{
-        border-right: 1px solid #ccc;
+//         .tab{
+//             padding-top: 20px;
+//             display: flex;
+//             position: relative;
+//            button{
+//       cursor: pointer;
+//       color: #ffffff;
+//       border: none;
+//       transition: .1s all ease-in;
+//       &:first-child{
+//         border-right: 1px solid #ccc;
       
-      }
-      background-color: transparent;
-      &:hover{
-background-color: rgba(66, 66, 66, 0.541);
-      }
-      padding: 5px 10px;
-      font-size: 16px;
+//       }
+//       background-color: transparent;
+//       &:hover{
+// background-color: rgba(66, 66, 66, 0.541);
+//       }
+//       padding: 5px 10px;
+//       font-size: 16px;
     
-           }
-        }
-        .tabContent{
-            padding-top: 5px;
-            p{
-                padding: 0 !important;
-                line-height: 1;
-                font-size: 16px !important;
-            }
-            background-color: rgba(75, 75, 75, 0.354);
-            width: 400px;
-            height: 110px;
-          display: none;
-        }
+//            }
+//         }
+//         .tabContent{
+//             padding-top: 5px;
+//             p{
+//                 padding: 0 !important;
+//                 line-height: 1;
+//                 font-size: 16px !important;
+//             }
+//             background-color: rgba(75, 75, 75, 0.354);
+//             width: 400px;
+//             height: 110px;
+//           display: none;
+//         }
       
     }
 }

@@ -9,13 +9,12 @@
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/scss/index.css">
-    <title>Document</title>
+    <title>Konul Mirieva</title>
 </head>
 
 <body>
     <div class="noise"></div>
 
-    <!-- filter üçün gizli SVG -->
     <svg width="0" height="0">
         <filter id="noise">
             <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
@@ -23,34 +22,40 @@
     </svg>
     <header class="header" data-aos="fade-up" data-aos-duration="1000">
         <div class="container">
-            <div class="row">
-                <a href="index.html" class="logo">
-                    <img src="assets/images/icons/chatgpt-logosu.svg" alt="">
-                </a>
+            <div class="row"> 
+                <a href="index.html" class="logo"> 
+                    <img src="assets/images/icons/chatgpt-logosu.svg" alt=""> 
+                </a> 
+                <i class="fa-solid fa-bars menu-bar"></i> 
+                
                 <div class="nav-area">
                     <nav class="nav-bar">
                         <ul class="nav-list">
                             <li class="nav-item"><a href="index.html">
-                                    <p>Main</p>
-                                    <p class="title">Home</p>
-                                </a></li>
+                                <p>Main</p>
+                                <p class="title">Home</p>
+                            </a></li>
                             <li class="nav-item"><a href="about.html">
-                                    <p>learn more</p>
-                                    <p class="title">About</p>
-                                </a></li>
+                                <p>learn more</p>
+                                <p class="title">About</p>
+                            </a></li>
                             <li class="nav-item"><a href="projects.html">
-                                    <p>Check about my</p>
-                                    <p class="title">Project</p>
-                                </a></li>
+                                <p>Check about my</p>
+                                <p class="title">Project</p>
+                            </a></li>
                             <li class="nav-item"><a href="contact.html">
-                                    <p>let's get</p>
-                                    <p class="title">contact</p>
-                                </a></li>
+                                <p>let's get</p>
+                                <p class="title">contact</p>
+                            </a></li>
                         </ul>
                     </nav>
-
-
                 </div>
+                <!-- <div class="connection-area">
+                    <div class="connection"> 
+                        <i class="fa-brands fa-linkedin"></i> 
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                </div> -->
             </div>
         </div>
     </header>
@@ -59,7 +64,8 @@
             <div style="height: 100px;"></div>
             <div class="container">
                 <div class="row">
-                    <h1 class="heading" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                    <h1 class="heading" data-aos="fade-right" data-aos-duration="1000" data-aos-offset="300"
+                        data-aos-easing="ease-in-sine">
                         <p class="name">Hey, I'm Konul </p>
                         <p class="g-text">and I'm a junior</p>
                         <p class="frontend">Frontend developer</p>
@@ -67,14 +73,14 @@
 
                     <p class="r-text">Writting clean, maintainable and scalable code that pushes the envelope.</p>
                     <div class="btns">
-                        <a href="assets/images/Konul Miriyeva CV.pdf" class="case-btn">
+                        <a href="projects.html" download="" class="case-btn">
                             <div class="case-text btn-text">
                                 <i class="fa-solid fa-arrow-right"></i>
                                 <span>case studies</span>
                                 <i class="fa-solid fa-briefcase"></i>
                             </div>
                         </a>
-                        <a href="#" class="download-btn" download="">
+                        <a href="assets/images/Konul Miriyeva CV.pdf" class="download-btn" download="">
                             <div class="download-text btn-text">
                                 <div class="download"><img src="assets/images/icons/download.svg" alt=""></div>
                                 <span>Download Resumé</span>
@@ -91,7 +97,7 @@
                 <div class="row">
                     <div class="heading">
                         <h2>With the right tools for the job</h2>
-                        <a href="#" class="view-expertise-btn">
+                        <a href="about.html" class="view-expertise-btn">
                             <div class="btn-text view-text">
                                 <i class="fa-solid fa-arrow-right"></i>
                                 <span>view stack expertise</span>
@@ -104,52 +110,6 @@
             <div style="height: 50px;"></div>
             <div class="slider">
                 <div class="slide-track">
-                    <!-- <div class="item">
-                        <i class="fa-brands fa-html5"></i>
-                        <span>HTML5</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-git-alt"></i>
-                        <span>git</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-github"></i>
-                        <span>github</span>
-                    </div>
-                    <div class="item">
-                        <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
-                        <span>SCSS</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-css3-alt"></i>
-                        <span>CSS</span>
-                    </div>
-                    <div class="item"><i class="fa-brands fa-square-js"></i>
-                        <span>JS</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-html5"></i>
-                        <span>HTML5</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-git-alt"></i>
-                        <span>git</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-github"></i>
-                        <span>github</span>
-                    </div>
-                    <div class="item">
-                        <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
-                        <span>scss</span>
-                    </div>
-                    <div class="item">
-                        <i class="fa-brands fa-css3-alt"></i>
-                        <span>css</span>
-                    </div>
-                    <div class="item"><i class="fa-brands fa-square-js"></i>
-                        <span>js</span>
-                    </div> -->
                 </div>
             </div>
         </section>
@@ -168,36 +128,6 @@
                         </a>
                     </div>
                     <div class="works-area">
-                        <!-- <div class="item item1" data-aos="zoom-in-right"  data-aos-duration="1000">
-                            <div class="item-img">
-                                <img src="assets/images/work-1.JPG" alt="">
-                            </div>
-                            <div class="item-text">
-                                <p>Sure Dry...</p>
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </div>
-                        </div>
-                        <div class="item item2" data-aos="zoom-in-left" data-aos-duration="1000">
-                            <div class="item-img"><img src="assets/images/work2.png" alt=""></div>
-                            <div class="item-text">
-                                <p>Gerimed Mobility</p>
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </div>
-                        </div> -->
-                        <!-- <div class="item item3" data-aos="zoom-in-right" data-aos-duration="1000">
-                            <div class="item-img"><img src="assets/images/work3.png" alt=""></div>
-                            <div class="item-text">
-                                <p>Cyclework Lbg</p>
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </div>
-                        </div>
-                        <div class="item item4" data-aos="zoom-in-left" data-aos-duration="1000">
-                            <div class="item-img"><img src="assets/images/work-2.JPG" alt=""></div>
-                            <div class="item-text">
-                                <p>Mobility Crunch</p>
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </div>
-                        </div> -->
                     </div>
                 </div>
             </div>
@@ -227,60 +157,10 @@
                         <div class="with">
                             <h4>Specializing in:</h4>
                             <div class="tech-stack">
-                                <!-- <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000"><i class="fa-brands fa-square-js"></i>
-                                    <p>Javascript</p>
-                                </div>
-                                <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000"><i class="fa-brands fa-html5"></i>
-                                    <p>HTML5</p>
-                                </div>
-                                <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000">
-                                    <div class="scss-icon"><img src="assets/images/icons/scss-icon.svg" alt=""></div>
-                                    <p>SCSS</p>
-                                </div>
-                                <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000"><i class="fa-brands fa-css3-alt"></i>
-                                    <p>CSS</p>
-                                </div>
-                                <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000">
-                                    <i class="fa-brands fa-git-alt"></i>
-                                    <p>Git</p>
-                                </div>
-                                <div class="tech-item" data-aos="flip-left"
-     data-aos-easing="ease-out-cubic"
-     data-aos-duration="2000">
-                                    <i class="fa-brands fa-github"></i>
-                                    <p>Github</p>
-                                </div> -->
                             </div>
                         </div>
-                         <div class="tab">
-                    <button type="button" onclick="showTabContent('general')" id="default" >General Skills</button>
-                    <button type="button" onclick="showTabContent('frontEnd')" >Frontend Skills</button>
-                </div>
-                <div id="general" class="tabContent">
-                    <!-- <p>Problem Solving &Analytical Thinking</p>
-                    <p>Team Collaboration & Communication</p>
-                    <p>Adaptability & Continuous Learning</p> -->
-                </div>
-                <div id="frontEnd" class="tabContent">
-                    <!-- <p>HTML5, CSS3, SCSS, JAVASCRIPT</p>
-                    <p>Responsive Web Design</p>
-                    <p>CSS Framework (Bootstrap, Tailwind CSS)</p>
-                    <p>JS Framework (React.js)</p> -->
-                </div>
                     </div>
-
                 </div>
-               
             </div>
         </section>
 
@@ -313,18 +193,25 @@
             <p class="powered-by">Powered by <span class="name-icon">Ⓚ</span> with <i class="fa-sharp fa-solid fa-heart"
                     style="color: #e01010;"></i></p>
             <div class="social-icons">
-                <a
-                    href="https://www.linkedin.com/in/k%C3%B6n%C3%BCl-mirieva-116673281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
-                    <i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.instagram.com/khnnnll?igsh=MjF3a3IzNzJxNHFn&utm_source=qr"><i
-                        class="fa-brands fa-instagram"></i></a>
             </div>
         </div>
     </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+           
+            const menuBar = document.querySelector('.menu-bar'); 
+       
+            const navArea = document.querySelector('.nav-area');   
 
-
+            menuBar.addEventListener('click', () => {
+         
+                navArea.classList.toggle('active');
+            });
+        });
+    </script>
     <script type="module" src="assets/js/app.js"></script>
+    <script type="module" src="assets/js/index.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();

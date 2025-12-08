@@ -6,8 +6,42 @@
         .row {
             padding-block: 85px;
             flex-direction: column;
-            
 
+   .tab{
+            padding-top: 20px;
+            display: flex;
+            position: relative;
+           button{
+      cursor: pointer;
+      color: #ffffff;
+      border: none;
+      transition: .1s all ease-in;
+      &:first-child{
+        border-right: 1px solid #ccc;
+      
+      }
+      background-color: transparent;
+      &:hover{
+background-color: rgba(66, 66, 66, 0.541);
+      }
+      padding: 5px 10px;
+      font-size: 16px;
+    
+           }
+        }
+        .tabContent{
+            padding: 5px 0 5px 10px ;
+            
+            p{
+                padding: 0 !important;
+                line-height: 1;
+                font-size: 16px !important;
+            }
+            background-color: rgba(75, 75, 75, 0.354);
+            width: 400px;
+            height: 115px;
+          display: none;
+        }
             .e-info {
                 display: flex;
 
@@ -44,8 +78,9 @@
 
                         p {
                             line-height: 1.7;
-                             span {
-                               word-spacing: 2px;
+
+                            span {
+                                word-spacing: 2px;
                                 font-weight: 700;
                             }
                         }
@@ -59,27 +94,31 @@
                     }
                 }
             }
-            .education{
+
+            .education {
                 width: 100%;
                 padding-left: 53%;
-               display: flex;
-               flex-direction: column;
-               .gray-p{
-                 color: rgb(146, 142, 142);
-                            font-weight: 700;
-                            font-size: 18px;
-               }
-              p {
-                            line-height: 1.7;
-                             span {
-                               word-spacing: 2px;
-                                font-weight: 700;
-                            }
-                        }
-                        
-                    h5 {
-                        font-size: 1.5rem;
+                display: flex;
+                flex-direction: column;
+
+                .gray-p {
+                    color: rgb(146, 142, 142);
+                    font-weight: 700;
+                    font-size: 18px;
+                }
+
+                p {
+                    line-height: 1.7;
+
+                    span {
+                        word-spacing: 2px;
+                        font-weight: 700;
                     }
+                }
+
+                h5 {
+                    font-size: 1.5rem;
+                }
             }
 
             .start-expertise {
@@ -106,7 +145,7 @@
                         p {
                             line-height: 1.5;
 
-                           
+
                         }
 
                         .italic-text {
@@ -178,142 +217,147 @@
 }
 
 @media (max-width:850px) {
-    
+
     .experience {
-    .container {
-        .row {
-            padding-block: 55px;
-            flex-direction: column;
-            
+        .container {
+            .row {
+                padding-block: 55px;
+                flex-direction: column;
 
-            .e-info {
-                display: flex;
-flex-direction: column;
-gap: 20px;
-                h3 {
-                    width: 100%;
-                    font-size: 3rem;
 
-                }
-
-                .info-text {
-                    width: 100%;
+                .e-info {
                     display: flex;
                     flex-direction: column;
                     gap: 20px;
 
-                    h5 {
-                        font-size: 1.5rem;
-                    }
-
-                    .info-item {
-                        position: relative;
-
-
-                        p {
-                            line-height: 1.7;
-                             span {
-                               word-spacing: 2px;
-                                font-weight: 700;
-                            }
-                        }
+                    h3 {
+                        width: 100%;
+                        font-size: 3rem;
 
                     }
-                }
-            }
-            .education{
-                width: 100%;
-                padding-left: 8%;
-               display: flex;
-               flex-direction: column;
-               
-         
-            }
 
-            .start-expertise {
-                padding-top: 64px;
-                display: flex;
-flex-direction: column;
-                h3 {
-                    width: 50%;
-                    font-size: 4rem;
-                }
-
-                .stack-info {
-                    width: 50%;
-
-                    .info-item {
+                    .info-text {
+                        width: 100%;
                         display: flex;
                         flex-direction: column;
-                        gap: 10px;
+                        gap: 20px;
 
                         h5 {
                             font-size: 1.5rem;
                         }
 
-                        p {
-                            line-height: 1.5;
+                        .info-item {
+                            position: relative;
 
-                           
-                        }
 
-                        .italic-text {
-                            display: flex;
-                            gap: 10px;
-                            align-items: center;
-                            color: rgb(113, 111, 111);
-                            font-style: italic;
+                            p {
+                                line-height: 1.7;
 
-                            .border {
-                                width: 3px;
-                                height: 20px;
-                                background-color: gray;
+                                span {
+                                    word-spacing: 2px;
+                                    font-weight: 700;
+                                }
                             }
 
                         }
+                    }
+                }
 
-                        .choice {
-                            padding-top: 10px;
+                .education {
+                    width: 100%;
+                    padding-left: 8%;
+                    display: flex;
+                    flex-direction: column;
+
+
+                }
+
+                .start-expertise {
+                    padding-top: 64px;
+                    display: flex;
+                    flex-direction: column;
+
+                    h3 {
+                        width: 50%;
+                        font-size: 4rem;
+                    }
+
+                    .stack-info {
+                        width: 50%;
+
+                        .info-item {
                             display: flex;
                             flex-direction: column;
-                            gap: 20px;
+                            gap: 10px;
 
-                            .tech-stack {
+                            h5 {
+                                font-size: 1.5rem;
+                            }
+
+                            p {
+                                line-height: 1.5;
+
+
+                            }
+
+                            .italic-text {
                                 display: flex;
-                                padding-block: 18px;
-                                gap: 15px;
+                                gap: 10px;
+                                align-items: center;
+                                color: rgb(113, 111, 111);
+                                font-style: italic;
 
-                                .tech-item {
-                                    transition: .2s all ease-out;
-                                    z-index: 7;
-                                    outline: 1px solid;
-                                    width: fit-content;
-                                    padding: 5px 10px;
+                                .border {
+                                    width: 3px;
+                                    height: 20px;
+                                    background-color: gray;
+                                }
+
+                            }
+
+                            .choice {
+                                padding-top: 10px;
+                                display: flex;
+                                flex-direction: column;
+                                gap: 20px;
+
+                                .tech-stack {
                                     display: flex;
-                                    align-items: center;
-                                    gap: 10px;
+                                    padding-block: 18px;
+                                    gap: 15px;
 
-                                    &:hover {
-                                        background-color: aliceblue;
+                                    .tech-item {
+                                        transition: .2s all ease-out;
+                                        z-index: 7;
+                                        outline: 1px solid;
+                                        width: fit-content;
+                                        padding: 5px 10px;
+                                        display: flex;
+                                        align-items: center;
+                                        gap: 10px;
+
+                                        &:hover {
+                                            background-color: aliceblue;
 
 
-                                    }
+                                        }
 
-                                    &:hover i,
-                                    &:hover p {
-                                        color: black;
-                                    }
+                                        &:hover i,
+                                        &:hover p {
+                                            color: black;
+                                        }
 
-                                    p {
-                                        line-height: normal;
-                                        padding-block: 0;
-                                        color: $techBtnColor;
+                                        p {
+                                            line-height: normal;
+                                            padding-block: 0;
+                                            color: $techBtnColor;
 
-                                    }
+                                        }
 
-                                    .scss-icon {
-                                        width: 20px;
-                                        height: 20px;
+                                        .scss-icon {
+                                            width: 20px;
+                                            height: 20px;
+                                        }
                                     }
                                 }
                             }
@@ -323,5 +367,4 @@ flex-direction: column;
             }
         }
     }
-}
 }

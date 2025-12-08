@@ -51,9 +51,10 @@
                             padding-right: 10px;
                             font-size: 1.3rem;
                             transition: .1 all ease-in;
-                            &:hover{
-                            
-                          text-shadow: 1px 1px 10px;
+
+                            &:hover {
+
+                                text-shadow: 1px 1px 10px;
                             }
                         }
 
@@ -61,9 +62,10 @@
                             color: rgb(160, 155, 155);
                             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
                             line-height: 1.75rem;
-                               &:hover{
-                            
-                          color: #ffffff;
+
+                            &:hover {
+
+                                color: #ffffff;
                             }
                         }
                     }
@@ -75,43 +77,113 @@
                 width: 50%;
                 display: flex;
                 flex-direction: column;
-                gap: 30px;
-               
+                gap: 0px;
+
+                input:focus,
+                textarea:focus {
+                    outline: none;
+                    border-bottom: 2px solid #5b5b5b;
+                }
+
 
 
                 input {
+                    width: 100%;
                     height: 50px;
                 }
 
+                .form-err-group {
+                    width: 100%;
+                    margin-bottom: 10px;
+                    position: relative;
+
+                    .error-msg {
+                        display: none;
+                        color: #ff4b4b;
+                        font-size: 14px;
+                        margin-top: 5px;
+                    }
+                                        &.error {
+    .error-msg {
+      display: block; // error class varsa görünəcək
+    }
+
+    
+  }
+                }
+
+                .error-msg {
+                    display: none;
+                    color: #ff4b4b;
+                    font-size: 14px;
+                    margin-top: 5px;
+
+
+                }
+
+
                 .form-group {
                     width: 100%;
-                    gap: 30px;
+                    gap: 20px;
                     display: flex;
 
+                    .form-err-group {
+                        margin-bottom: 10px;
+                        position: relative;
 
-                   
-                }
-                 textarea {
-                        height: 150px;
-                         background-color: rgba(39, 38, 38, 0.384);
-                         border: 0;
-                         resize: none;
-                          color: #ffffff;
+                        .error-msg {
+                            display: none;
+                            color: #ff4b4b;
+                            font-size: 14px;
+                            margin-top: 5px;
+
+                        }
+
+                        &.error {
+    .error-msg {
+      display: block; // error class varsa görünəcək
+    }
+
+    
+  }
+                    }
+
+                    .error-msg {
+                        display: none;
+                        color: #ff4b4b;
+                        font-size: 14px;
+                        margin-top: 5px;
                     }
 
                     
-                    input {
-                        padding-left: 20px;
-                        font-size: 1.1rem;
-                        background-color: rgba(39, 38, 38, 0.384);
-                        width: 100%;
-outline: 0;
-border: 0;
- color: #ffffff;
-&:hover{
-    border-bottom: 1px solid gray;
-}
+    
+     
+                }
+
+                textarea {
+                    width: 100%;
+                    height: 150px;
+                    background-color: rgba(39, 38, 38, 0.384);
+                    border: 0;
+                    resize: none;
+                    color: #ffffff;
+                }
+
+
+                input {
+                    padding-left: 20px;
+                    font-size: 1.1rem;
+                    background-color: rgba(39, 38, 38, 0.384);
+                    width: 100%;
+                    outline: 0;
+                    border: 0;
+                    color: #ffffff;
+
+                    &:hover {
+                        border-bottom: 1px solid gray;
                     }
+                }
+
                 .send-btn {
                     border: 0;
                     outline: 0;
@@ -119,7 +191,8 @@ border: 0;
                     @include btn(190px, 55px, 30px);
                     background-color: $btnColor;
 
-cursor: pointer;
+                    cursor: pointer;
+
                     .btn-text {
                         white-space: nowrap;
                         left: -30px;
@@ -142,38 +215,37 @@ cursor: pointer;
 
 @media (max-width:850px) {
     .contact {
-    .container {
-        .row {
-            padding-block: 35px;
-flex-direction: column;
-gap: 34px;
-            .contact-info {
+        .container {
+            .row {
+                padding-block: 35px;
                 flex-direction: column;
-                width: 100%;
-                gap: 40px;
+                gap: 34px;
 
-                h3 {
-                    font-size: 2.3rem;
-                    white-space: nowrap;
-                
+                .contact-info {
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 40px;
+
+                    h3 {
+                        font-size: 2.3rem;
+                        white-space: nowrap;
+
+                    }
+
+
+
                 }
 
-
-             
-            }
-
-            .contact-form {
-                z-index: 9;
-                width: 100%;
-               
-               
+                .contact-form {
+                    z-index: 9;
+                    width: 100%;
 
 
-           
-                    
-               
+
+
+
+                }
             }
         }
     }
-}
 }

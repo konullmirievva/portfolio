@@ -1,21 +1,26 @@
+//* project.html datalari
 export const projectCardData = [
     {
         id: 1,
-        title: 'Fyree Magazine',
+        title: 'Fyrre Magazine',
         image: 'assets/images/work-2.JPG',
+        description: 'Fyrre Magazine is a modern online platform celebrating art in all its forms, from street art and sculptures to contemporary paintings. The site offers curated articles, showcasing creative works and insights from talented artists, while providing readers with a visually engaging experience. Its goal is to inspire creativity, broaden appreciation for artistic expression, and connect audiences with the evolving world of visual culture.'
     },
     {
         id: 2,
         title: 'Cake Shop',
         image: 'assets/images/cake-shop.png',
+        description:'Cake Shop is an elegant online platform showcasing a variety of freshly made, delicious cakes. The site combines visually appealing photography with an easy-to-navigate layout, highlighting different cake flavors and styles. Customers can explore the menu, learn about the shop’s dedication to quality ingredients, and conveniently place orders online. Designed to delight both the eyes and taste buds, the website reflects the shop’s commitment to creating memorable and delectable desserts.'
     },
     {
         id: 3,
         title: 'Conference',
         image: 'assets/images/work4.png',
+        description:'Fyrre Magazine is a modern online platform celebrating art in all its forms, from street art and sculptures to contemporary paintings. The site offers curated articles, showcasing creative works and insights from talented artists, while providing readers with a visually engaging experience. Its goal is to inspire creativity, broaden appreciation for artistic expression, and connect audiences with the evolving world of visual culture.'
     }
 ]
 
+//* Home tech-stack datalar
 export const techItemData = [
     {
         id: 1,
@@ -50,7 +55,7 @@ export const techItemData = [
     }
 
 ]
-
+//* Home Works data
 export const worksData = [
     {
         id: 1,
@@ -68,6 +73,7 @@ export const worksData = [
     }
 ]
 
+//* About.html experience bolmesi
 export const skillsData = [
     {
         title: "HTML5",
@@ -94,7 +100,7 @@ export const skillsData = [
         description: "VS Code, Chrome DevTools, npm, Postman, Git/GitHub, REST API integration."
     }
 ]
-
+//* index.html slider hisse
 export const slideItemData = [
     {
         icon: 'fa-brands fa-html5',
@@ -118,6 +124,8 @@ export const slideItemData = [
         title: 'JS'
     }
 ]
+
+//* About.html Tab'in datalari
 export const generalSkillsDt = [
 
     {
@@ -138,19 +146,59 @@ export const generalSkillsDt = [
 
 export const frontEndSkillsDt = [
     {
-        id:1,
+        id: 1,
         skill: 'HTML5, CSS3, SCSS, JAVASCRIPT'
     },
-      {
-        id:2,
+    {
+        id: 2,
         skill: 'Responsive Web Design'
     },
-      {
-        id:3,
+    {
+        id: 3,
         skill: 'CSS Framework (Bootstrap, Tailwind CSS)'
     },
-      {
-        id:4,
+    {
+        id: 4,
         skill: 'JS Framework (React.js)'
+    }
+]
+//
+
+//* Footer link datalari
+export const footerLinkData = [
+    {
+        id: 1,
+        title: 'linkedin',
+        href: 'https://www.linkedin.com/in/k%C3%B6n%C3%BCl-mirieva-116673281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
+        icon: 'fa-brands fa-linkedin'
+    },
+    {
+        id: 2,
+        title: 'github',
+        href: 'https://github.com/konullmirievva',
+        icon: 'fa-brands fa-github'
+    },
+    {
+        id: 3,
+        title: 'instagram',
+        href: 'https://www.instagram.com/khnnnll?igsh=MjF3a3IzNzJxNHFn&utm_source=qr',
+        icon: 'fa-brands fa-instagram'
+    }
+]
+
+//* Contact.html datas
+export const contactLinksDt = [
+    {
+        id: 1,
+        title: 'Email',
+        href: 'https://mail.google.com/mail/?view=cm&fs=1&to=konullmirieva@gmail.com&su=&body=',
+        description: 'konullmirieva@gmail.com'
+
+    },
+    {
+        id: 2,
+        title: 'Phone Number',
+        href: 'tel:+994557925406',
+        description: '(+994) 55 792 54 06'
     }
 ]

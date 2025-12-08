@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="assets/scss/admin.css">
+</head>
+<body>
+
+<div class="admin-panel">
+
+
+  <aside class="sidebar">
+    <div class="logo">Admin<span>Panel</span></div>
+    <nav class="menu">
+      <a href="#" class="active">Projects</a>
+      <a href="#">Users</a>
+      <a href="#">Settings</a>
+      <a href="#">Logout</a>
+    </nav>
+  </aside>
+
+
+  <main class="main-content">
+
+
+    <header class="topbar">
+      <h1>Projects</h1>
+      <div class="profile">Admin</div>
+    </header>
+
+
+    <section class="add-project">
+      <h2 class="section-title">Add New Project</h2>
+      <form id="addProjectForm">
+        <label>Project Name</label>
+        <input type="text" id="projectName" placeholder="Enter project name" required>
+
+        <label>Project Image</label>
+        <input type="file" id="projectImage">
+
+        <label>Description</label>
+        <textarea id="projectDescription" placeholder="Write a short description" required></textarea>
+
+        <button type="submit">Add Project</button>
+      </form>
+    </section>
+
+  
+    <section class="project-section">
+      <h2 class="section-title">Existing Projects</h2>
+      <div class="project-list" id="projectList">
+   
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>
