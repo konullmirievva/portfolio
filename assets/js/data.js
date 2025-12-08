@@ -14,9 +14,9 @@ export const projectCardData = [
     },
     {
         id: 3,
-        title: 'Conference',
-        image: 'assets/images/work4.png',
-        description:'Fyrre Magazine is a modern online platform celebrating art in all its forms, from street art and sculptures to contemporary paintings. The site offers curated articles, showcasing creative works and insights from talented artists, while providing readers with a visually engaging experience. Its goal is to inspire creativity, broaden appreciation for artistic expression, and connect audiences with the evolving world of visual culture.'
+        title: 'Weather',
+        image: '',
+        description:'This Weather App is a modern and responsive web application that provides real-time weather information for any city worldwide. Built with React, it integrates with an external weather API to deliver accurate temperature, humidity, wind speed, and overall weather conditions in a clean and intuitive UI.'
     }
 ]
 

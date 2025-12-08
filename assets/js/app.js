@@ -11,6 +11,8 @@ const writeSocialIcons = () => {
     });
 }
 
+ 
+
 // assets/js/app.js və ya index.js faylınıza əlavə edin
 
 
